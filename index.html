@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AyyappaAnnadanam | Hyderabad</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#fffaf2;color:#29251f}
+header{background:#fff;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;box-shadow:0 2px 12px #00000010}
+.logo{font-size:23px;font-weight:bold;color:#a94b0b}
+nav a{margin-left:22px;text-decoration:none;color:#493b2c;font-weight:600}
+.hero{text-align:center;padding:85px 20px;background:linear-gradient(120deg,#9e3f09,#e88b24);color:white}
+.hero h1{font-size:42px;margin-bottom:15px}
+.hero p{font-size:18px;line-height:1.6}
+.search{background:white;color:#333;padding:22px;border-radius:12px;max-width:750px;margin:30px auto 0;display:flex;gap:10px;flex-wrap:wrap}
+.search input,.search select{flex:1;min-width:160px;padding:13px;border:1px solid #ddd;border-radius:7px;font-size:15px}
+button{background:#a94b0b;color:white;border:0;padding:13px 22px;border-radius:7px;cursor:pointer;font-weight:bold}
+section{padding:55px 7%}
+h2{text-align:center;font-size:29px;margin-bottom:12px}
+.sub{text-align:center;color:#777;margin-bottom:30px}
+.empty{background:white;border:1px solid #eee;padding:45px 20px;text-align:center;border-radius:12px;max-width:750px;margin:auto}
+.empty p{color:#777;margin-top:12px;line-height:1.6}
+.features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.feature{background:white;padding:25px;border-radius:12px;text-align:center;border:1px solid #eee}
+.feature .emoji{font-size:35px;margin-bottom:12px}
+.feature p{color:#777;margin-top:10px;line-height:1.5}
+.cta{text-align:center;background:#fff0d9;padding:45px 20px}
+footer{background:#29251f;color:white;text-align:center;padding:25px;line-height:1.8}
+@media(max-width:650px){
+header{flex-direction:column;gap:15px}
+nav a{margin:0 7px;font-size:13px}
+.hero h1{font-size:31px}
+.features{grid-template-columns:1fr}
+.search{flex-direction:column}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🙏 AyyappaAnnadanam</div>
+<nav>
+<a href="#">Home</a>
+<a href="#spots">Find Spots</a>
+<a href="#about">About</a>
+</nav>
+</header>
+
+<div class="hero">
+<h1>🙏 Swamiye Saranam Ayyappa</h1>
+<p>Find Annadanam locations across Hyderabad.<br>
+Share food. Spread kindness. Serve everyone.</p>
+
+<div class="search">
+<input type="text" id="area" placeholder="Enter area or locality">
+<input type="date" id="eventDate">
+<button onclick="searchSpots()">Search</button>
+</div>
+</div>
+
+<section id="spots">
+<h2>Annadanam Locations</h2>
+<p class="sub">Find Annadanam information in Hyderabad</p>
+
+<div class="empty" id="results">
+<div style="font-size:45px">🍛</div>
+<h3>Welcome to AyyappaAnnadanam</h3>
+<p>Verified Annadanam locations will appear here.<br>
+We are preparing our Hyderabad location directory.</p>
+</div>
+</section>
+
+<section id="about">
+<h2>How It Works</h2>
+<p class="sub">Together, let's make Annadanam information accessible to everyone.</p>
+<div class="features">
+<div class="feature">
+<div class="emoji">📍</div>
+<h3>Find Locations</h3>
+<p>Discover Annadanam spots around Hyderabad.</p>
+</div>
+<div class="feature">
+<div class="emoji">📅</div>
+<h3>Event Details</h3>
+<p>Check dates, timings and food information.</p>
+</div>
+<div class="feature">
+<div class="emoji">🙏</div>
+<h3>Share Information</h3>
+<p>Help others by sharing Annadanam details.</p>
+</div>
+</div>
+</section>
+
+<div class="cta">
+<h2>Annadanam is Mahadanam</h2>
+<p style="margin:15px 0">Food is one of the greatest gifts we can share.</p>
+</div>
+
+<footer>
+<strong>AyyappaAnnadanam</strong>
+<p>Serving Hyderabad with devotion and kindness.</p>
+<p>Swamiye Saranam Ayyappa 🙏</p>
+</footer>
+
+<script>
+function searchSpots(){
+const area=document.getElementById("area").value;
+const date=document.getElementById("eventDate").value;
+alert("Search system will be connected to our database in the next development step.");
+}
+</script>
+
+</body>
+</html>
